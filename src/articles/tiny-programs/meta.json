@@ -1,0 +1,18 @@
+{
+  "slug": "tiny-programs",
+  "title": "Tiny Programs",
+  "date": "2026-12-29",
+  "tagline": "Read a digit in 154 bytes, draw one in 398, and train a network to paint in 146.",
+  "summary": "Three interactive essays explain how small Python programs recognise handwriting, generate new digits and learn an image from its pixel coordinates. Follow the numbers from input to output and try your own examples.",
+  "readingTime": "20 min",
+  "difficulty": "Beginner",
+  "collection": "Deep learning",
+  "order": 60,
+  "status": "published",
+  "tags": ["MNIST", "Classification", "Diffusion", "Neural Networks", "Backpropagation"],
+  "highlights": [
+    "Draw a digit and trace the 57 measurements behind its predicted label.",
+    "Change the shape of a handwritten digit and follow six denoising steps.",
+    "Train a small sine network to paint a photo in your browser."
+  ]
+}
